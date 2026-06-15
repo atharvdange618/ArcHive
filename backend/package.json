@@ -23,7 +23,7 @@
     "hono-rate-limiter": "^0.4.2",
     "ioredis": "^5.4.1",
     "jsdom": "^26.1.0",
-    "mongoose": "^8.16.2",
+    "mongoose": "^8.23.1",
     "natural": "^8.1.0",
     "puppeteer": "^24.14.0",
     "puppeteer-core": "^10.4.0",
